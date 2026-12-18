@@ -1,0 +1,92 @@
+[487:515:1203/212342.040497:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[487:515:1203/212342.046844:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:515:1203/212342.046934:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[487:515:1203/212342.046988:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[529:529:1203/212342.068964:WARNING:sandbox/policy/linux/sandbox_linux.cc:404] InitializeSandbox() called with multiple threads in process gpu-process.
+[487:515:1203/212342.069617:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:515:1203/212342.094070:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:487:1203/212342.136021:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:515:1203/212342.136113:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:515:1203/212342.136139:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:487:1203/212342.136142:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.
+[487:515:1203/212342.136150:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:515:1203/212342.136161:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:515:1203/212342.136171:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:515:1203/212342.136181:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:487:1203/212342.139835:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:487:1203/212342.142581:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:515:1203/212342.143706:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:487:1203/212342.146821:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:487:1203/212342.146858:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:487:1203/212342.146920:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:515:1203/212342.146820:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[487:515:1203/212342.147580:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[487:515:1203/212342.147605:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:487:1203/212342.149621:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:515:1203/212342.150029:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:487:1203/212342.159890:WARNING:dbus/property.cc:94] Failed to connect to PropertiesChangedsignal.
+[487:487:1203/212342.159921:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: 
+[487:487:1203/212342.159932:WARNING:dbus/property.cc:174] GetAll request failed for: org.freedesktop.UPower.Device
+[487:487:1203/212342.159951:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:487:1203/212342.162325:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:515:1203/212342.162423:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:487:1203/212342.167563:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:515:1203/212342.167633:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[487:487:1203/212342.169634:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[487:487:1203/212342.169651:WARNING:ui/base/idle/idle_linux.cc:98] None of the known D-Bus ScreenSaver services could be used.
+[487:487:1203/212342.675031:INFO:CONSOLE:11415] "Hoot DOM helpers available from `window.hoot`", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11415)
+[487:487:1203/212342.675419:INFO:CONSOLE:11405] "[1/10] Tour LotScanningInsteadofInputTour → Step Start PoS (trigger: .screen-login .btn.open-register-btn)", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11405)
+[487:487:1203/212342.681213:INFO:CONSOLE:9414] "IndexedDB 1 Ready", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (9414)
+[487:487:1203/212343.798683:INFO:CONSOLE:1629] "Owl is running in 'dev' mode.", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (1629)
+[487:487:1203/212343.935921:INFO:CONSOLE:11405] "[2/10] Tour LotScanningInsteadofInputTour → Step confirm dialog (trigger: .modal:not(.o_inactive_modal) .modal-footer .btn-primary:contains("Open Register"))", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11405)
+[487:487:1203/212344.049510:INFO:CONSOLE:11405] "[3/10] Tour LotScanningInsteadofInputTour → Step click product 'Lot Product 1' (trigger: article.product .product-content .product-name:contains("Lot Product 1"))", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11405)
+[487:487:1203/212344.896062:INFO:CONSOLE:11405] "[4/10] Tour LotScanningInsteadofInputTour → Step PoS model scan barcode '10120000515' (trigger: body)", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11405)
+[487:487:1203/212344.958724:INFO:CONSOLE:11405] "[5/10] Tour LotScanningInsteadofInputTour → Step click pay button (trigger: .product-screen .pay-order-button)", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11405)
+[487:487:1203/212354.970401:INFO:CONSOLE:11419] "console.groupEnd", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11419)
+[487:487:1203/212354.970494:INFO:CONSOLE:11419] "FAILED: [5/10] Tour LotScanningInsteadofInputTour → Step click pay button (trigger: .product-screen .pay-order-button).
+Element has been found.
+BUT: It is not allowed to do action on an element that's below a modal.
+BUT: Element is not enabled. TIP: You can use :enable to wait the element is enabled before doing action on it.
+TIMEOUT step failed to complete within 10000 ms.", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11419)
+[487:487:1203/212354.970753:INFO:CONSOLE:11419] "{
+  "content": "confirm dialog",
+  "trigger": ".modal:not(.o_inactive_modal) .modal-footer .btn-primary:contains(\"Open Register\")",
+  "run": "click"
+},
+{
+  "content": "click product 'Lot Product 1'",
+  "trigger": "article.product .product-content .product-name:contains(\"Lot Product 1\")",
+  "run": "click"
+},
+{
+  "content": "PoS model scan barcode '10120000515'",
+  "trigger": "body",
+  "run": "[function]"
+},
+---------- FAILED: [5/10] Tour LotScanningInsteadofInputTour → Step click pay button (trigger: .product-screen .pay-order-button) ----------
+{
+  "isActive": [
+    "desktop"
+  ],
+  "content": "click pay button",
+  "trigger": ".product-screen .pay-order-button",
+  "run": "click"
+},
+--------------------------------------------------------------------------------------------------------------------------------------------
+{
+  "isActive": [
+    "mobile"
+  ],
+  "content": "click pay button",
+  "trigger": ".btn-switchpane:contains('Pay')",
+  "run": "click"
+},
+{
+  "content": "now in payment screen",
+  "trigger": ".pos-content .payment-screen"
+},
+{
+  "content": "click 'Cash' payment method",
+  "trigger": ".paymentmethods .button.paymentmethod .payment-name:contains(\"Cash\")",
+  "run": "click"
+},", source: http://127.0.0.1:8069/web/assets/db52edc/point_of_sale.assets_prod.min.js (11419)
